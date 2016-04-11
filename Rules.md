@@ -14,11 +14,3 @@ exported as default.
 * `defaultExportContainer`: A container should be exported as default.
 * `exportMappers`: If a mapper function is used to compose a component, it
 should be exported.
-
-
-## Contributor guide
-
-* Clone this repository and run `npm install`.
-* Write your code under `/lib`.
-* `npm run-script` compile compiles your ES2015 code in `/lib` into `/dist`.
-* `npm test` compiles the code and runs the tests.
